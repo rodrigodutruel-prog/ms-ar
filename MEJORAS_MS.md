@@ -1,3 +1,15 @@
+MS AR y 3DDUT AR 4.41.0
+
+- Verificar: avisa lo que no coincide con el 3D. Mientras se recorre la pieza con el seguimiento perfecto, la aplicación compara parte por parte el 3D con la pieza real. Una parte que no está, o está en otro lado, se pinta en fucsia en el 3D, con un aro, una línea fina y un cartel chico al margen: «NO COINCIDE · Falta o es distinta», o «CORRIDA · Corrida 14 mm». La tarjeta de arriba suma la etiqueta «1 DIFERENCIA» y el teléfono da un toque corto. Tocando el cartel: qué es, cuánto y desde dónde se midió, «Sacar foto» (la foto lleva el cartel) e «Ignorar».
+- Medido en milímetros: el corrimiento sale de dónde está el borde real de esa parte respecto del 3D, visto desde dos lados. Si se pudo medir en una sola dirección dice «14 mm o más» y pide rodearla. Lo más fino que se mide depende de la distancia: unos 4 mm a 1,5 m y 8 a 10 mm a 2,5-3 m; más cerca, más fino. Si una parte parece corrida pero se vio de un solo lado, la tarjeta dice «revisando una parte: mirala desde otro lado».
+- No avisa por cualquier cosa: pide dos lados distintos, que el borde corrido explique claramente más que «en su lugar», no juzga lo que apoya en el piso (ahí la sombra engaña) y una diferencia tiene que repetirse antes de mostrarse.
+- Botón «Avisos»: apagarlos o elegir la tolerancia (3, 5 o 10 mm; arranca en 5).
+- El 3D resalta más: las aristas van del color de la marca saturado, con un filo oscuro debajo que las separa de la chapa clara, y las caras son más transparentes de frente y más llenas de canto.
+
+Verificado en la PC con imágenes simuladas, el seguidor de verdad y la cámara rodeando la pieza: con la pieza completa, ningún aviso en 10 recorridos (lejos, cerca, pieza oscura, un tacho tapando una punta, tolerancia de 2 mm). Falta la brida, falta la placa, falta una diagonal mirada de cerca: avisa en el lugar. Placa corrida 25 mm, mirada a 2,7 m: «25 mm o más»; 15 mm mirada de cerca: «14 mm»; 10 mm de cerca: «8 a 10 mm o más»; travesaño corrido 30 mm: «18 mm o más» (se ve desde una sola altura). No alcanza: 15 mm mirada desde 2,7 m (pide verla de otro lado) y menos de 10 mm a más de 2 m. Todavía no se probó en el teléfono.
+
+Instalar cada APK 4.41.0 sobre la anterior, sin desinstalar.
+
 MS AR y 3DDUT AR 4.40.4
 
 - Verificar: la aplicación busca sola la pieza. Ya no hace falta encuadrar la pieza entera ni acomodar el 3D encima: se apunta la mira a la pieza, o a una parte, se sostiene el teléfono quieto y un detector prueba el 3D en todos los giros y con cada parte suya bajo la mira. Lo que encuentra se lo pasa al seguidor, que lo confirma como siempre. La 4.40.3 no lo lograba: el 3D se sostiene por su centro y girado como el teléfono, y de cerca no había forma de ponerlo sobre la parte que se mira.
