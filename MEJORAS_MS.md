@@ -1,3 +1,16 @@
+MS AR y 3DDUT AR 4.42.0
+
+- Verificar: una vez enganchado, el 3D queda CLAVADO. Ya no se corrige todo el tiempo ni sale a buscar la pieza cada vez que uno se mueve: se camina alrededor y no se mueve. Solo se acomoda con el teléfono quieto y la pieza bien a la vista (una punta, una esquina, una brida), y de a una vez. Mirando un tramo liso de la pieza no se toca: eso era lo que lo hacía deslizarse.
+- La etiqueta dice «3D CLAVADO» y, cuando además lo que se ve coincide con el 3D, «3D CLAVADO · COINCIDE». Si la pieza sale de la vista y vuelve, no hay que engancharla de nuevo.
+- Botón «Reajustar» (donde estaba «Fijado»): si se lo ve corrido, lo vuelve a poner sobre la pieza buscando alrededor de donde está. Conviene apretarlo quieto, mirando una punta o una esquina.
+- Piezas grandes, botón «Marcar 2 puntos»: se toca un lugar en el 3D (una punta, una brida, una esquina), se apunta la mira ⊕ a ese mismo lugar en la pieza real y se toca la pantalla; lo mismo con un segundo lugar, lo más lejos posible del primero. El 3D queda ubicado sin ver la pieza entera, se ajusta solo unos segundos y queda clavado. No usa la medición de distancia del teléfono (en chapa blanca y lisa falla): si los dos puntos quedan uno detrás del otro, avisa y pide marcarlos de nuevo vistos de costado.
+- Encuadre: el 3D ya no se va al fondo del taller (quedaba diminuto, a más de 10 m, cuando la mira apuntaba a un hueco).
+- Avisos de diferencias: se miden solo con el teléfono quieto, se borran si el 3D se reajusta y arrancan con tolerancia de 10 mm.
+
+Probado en la PC con imágenes simuladas y con las capturas reales del 1 de diciembre; el 3D clavado, «Reajustar» y «Marcar 2 puntos» todavía no se probaron en el teléfono. Cuánto queda quieto el 3D al caminar depende de cómo el teléfono sigue el lugar; si se corre, «Reajustar».
+
+Instalar cada APK 4.42.0 sobre la anterior, sin desinstalar.
+
 MS AR y 3DDUT AR 4.41.0
 
 - Verificar: avisa lo que no coincide con el 3D. Mientras se recorre la pieza con el seguimiento perfecto, la aplicación compara parte por parte el 3D con la pieza real. Una parte que no está, o está en otro lado, se pinta en fucsia en el 3D, con un aro, una línea fina y un cartel chico al margen: «NO COINCIDE · Falta o es distinta», o «CORRIDA · Corrida 14 mm». La tarjeta de arriba suma la etiqueta «1 DIFERENCIA» y el teléfono da un toque corto. Tocando el cartel: qué es, cuánto y desde dónde se midió, «Sacar foto» (la foto lleva el cartel) e «Ignorar».
