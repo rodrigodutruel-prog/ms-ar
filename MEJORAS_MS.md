@@ -1,3 +1,17 @@
+MS AR y 3DDUT AR 4.43.0
+
+- Verificar: una vez enganchado, el 3D se queda sobre la pieza mientras se camina alrededor, sin saltar ni volver a engancharse. Ya no se corrige de golpe con cada vista: junta lo que ve desde cada lado y se va asentando, y si el teléfono pierde un poco la ubicación al caminar se acomoda solo, de a milímetros. Solo salta si el teléfono se corrió de verdad (más de 6 cm o 5 grados), y ahí vuelve a la pieza en menos de un segundo.
+- Encuentra la pieza mucho más rápido. La búsqueda ya no depende de la distancia que mide el teléfono (en chapa blanca y lisa medía el fondo del taller): supone la pieza apoyada en el piso y prueba alturas de cámara. Con las capturas reales del taller engancha 16 de 30 veces en vez de 2 de 30, sin engancharse en un lugar equivocado.
+- Avisos de diferencias: ya no se borran a cada rato; se miden con el 3D asentado y el teléfono quieto.
+- «Marcar 2 puntos»: si con esos dos puntos el 3D podía ir de dos maneras, decide con la medición del teléfono o pide marcar otros (antes podía elegir mal).
+- Después de Ajustar y Fijar a mano en Verificar, el 3D se ajusta solo a la pieza unos segundos.
+- Etiquetas: «3D SOBRE LA PIEZA · COINCIDE» y «3D EN SU LUGAR · NO COINCIDE».
+- Las capturas para revisar en la PC guardan además dónde estaba dibujado el 3D y la ubicación del teléfono.
+
+Probado en la PC con imágenes simuladas y con las 14 capturas reales del 1 de diciembre; todavía no se probó en el teléfono.
+
+Instalar cada APK 4.43.0 sobre la anterior, sin desinstalar.
+
 MS AR y 3DDUT AR 4.42.0
 
 - Verificar: una vez enganchado, el 3D queda CLAVADO. Ya no se corrige todo el tiempo ni sale a buscar la pieza cada vez que uno se mueve: se camina alrededor y no se mueve. Solo se acomoda con el teléfono quieto y la pieza bien a la vista (una punta, una esquina, una brida), y de a una vez. Mirando un tramo liso de la pieza no se toca: eso era lo que lo hacía deslizarse.
